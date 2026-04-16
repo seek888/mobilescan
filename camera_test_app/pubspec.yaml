@@ -1,0 +1,21 @@
+name: camera_test_app
+description: A test app for mobile_scanner with QR scan and photo capture modes
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mobile_scanner:
+    path: ../mobile_scanner_analysis
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
